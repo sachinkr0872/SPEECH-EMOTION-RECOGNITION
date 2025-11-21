@@ -45,8 +45,7 @@ speech-emotion-recognition/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Meghashyam-adimallam/speech-emotion-recognition.git
-cd speech-emotion-recognition
+git clone https://github.com/sachinkr0872/SPEECH-EMOTION-RECOGNITION
 ````
 
 ### 2. Install dependencies
